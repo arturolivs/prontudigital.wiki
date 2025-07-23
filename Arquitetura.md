@@ -23,7 +23,7 @@ A arquitetura é **baseada em microsserviços**, com foco em **segurança, escal
                 ▼               ▼               ▼
 ┌───────────────┴───┐ ┌─────────┴─────────┐ ┌───┴─────────────────┐
 │ **Serviço de      │ │ **Serviço de      │ │ **Serviço de        │
-│  Autenticação**   │ │  Agendamento**    │ │  Prontuário (PEP)** │
+│  Usuários**   │ │  Agendamento**    │ │  Prontuário (PEP)** │
 └───────────────┬───┘ └─────────┬─────────┘ └───┬─────────────────┘
                 │               │               │
                 ▼               ▼               ▼
