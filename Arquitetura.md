@@ -1,7 +1,5 @@
-# **Desenho Arquitetural**
-
 ## **1. Visão Geral da Arquitetura**
-A arquitetura proposta é **baseada em microsserviços**, com foco em **segurança, escalabilidade e desempenho**. Utilizaremos um **API Gateway** para roteamento e segurança, **cache distribuído** para melhorar a performance e **mecanismos de auditoria e criptografia** para conformidade com a LGPD.
+A arquitetura é **baseada em microsserviços**, com foco em **segurança, escalabilidade e desempenho**. Utilizaremos um **API Gateway** para roteamento e segurança, **cache distribuído** para melhorar a performance e **mecanismos de auditoria e criptografia** para conformidade com a LGPD.
 
 ---
 
