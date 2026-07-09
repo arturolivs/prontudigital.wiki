@@ -9,7 +9,7 @@ O sistema será desenvolvido para gerenciar as operações de uma clínica de en
 
 ### **2.1 Módulo de Autenticação e Perfis de Acesso**  
 - **RF01:** Login com autenticação por e-mail e senha.  
-- **RF02:** Diferentes níveis de acesso (Administrador, Enfermeiro, Recepcionista, Paciente).  
+- **RF02:** Diferentes níveis de acesso (Administrador, Enfermeiro).  
 - **RF03:** Recuperação de senha via e-mail.  
 
 ### **2.2 Módulo de Cadastro**  
